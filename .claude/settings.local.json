@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python3 -c \":*)",
+      "Bash(npx --version)",
+      "WebFetch(domain:www.digitalex.co.il)",
+      "Bash(open ~/Downloads/DigitalEx_ROI_20260315.pdf)",
+      "Bash(python3 -m pip install pypdf -q)",
+      "Bash(ls -la ~/Downloads/DigitalEx_ROI_20260315*.pdf)",
+      "Bash(ls -la \"/Users/yuvalhanan/Downloads/DigitalEx_ROI_20260315 \\(19\\).pdf\")",
+      "Bash(/tmp/cloudflared --version)"
+    ]
+  }
+}
