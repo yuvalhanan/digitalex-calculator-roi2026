@@ -1242,9 +1242,9 @@ function exportPDF() {
 
 </div>`;
 
-  // ── Mount hidden & centered so html2canvas renders correctly ──
+  // ── Mount off-screen (visible, no opacity:0) so html2canvas renders correctly ──
   const wrapper = document.createElement('div');
-  wrapper.style.cssText = 'position:fixed;left:50%;top:0;transform:translateX(-50%);z-index:-9999;opacity:0;pointer-events:none;background:#fff;width:794px;overflow:hidden;';
+  wrapper.style.cssText = 'position:fixed;left:0;top:0;z-index:-9999;pointer-events:none;background:#fff;width:794px;overflow:hidden;';
   wrapper.innerHTML = pdfHTML;
   document.body.appendChild(wrapper);
 
